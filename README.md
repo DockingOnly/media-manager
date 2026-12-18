@@ -66,3 +66,8 @@ Open **Settings** and paste a free TMDB API key (themoviedb.org → Settings →
 ```
 .venv\Scripts\python tests\run_all.py
 ```
+
+## License
+
+[PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) (full terms in [LICENSE](LICENSE)): you may read and use it for
+noncommercial purposes, but not change it, build on it or redistribute it.
